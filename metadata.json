@@ -1,0 +1,6 @@
+{
+  "name": "Global News Connect",
+  "description": "A high-fidelity full-stack world news application delivering real-time, curated, and personalized news from global trusted sources, featuring search grounding, offline caching, and user management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

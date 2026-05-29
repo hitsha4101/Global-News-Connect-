@@ -1,0 +1,32 @@
+{
+  "name": "Global News Connect",
+  "short_name": "GNC News",
+  "description": "Daily world news dispatches and global news curation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#C41E3A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/21/21601.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/21/21601.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["news", "education"],
+  "shortcuts": [
+    {
+      "name": "Front Page",
+      "url": "/",
+      "description": "Open today's dispatch"
+    }
+  ]
+}

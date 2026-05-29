@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-paper: #FAF9F6;
+  --color-ink: #141414;
+  --color-accent: #C41E3A;
+  --color-ash: #666666;
+  --color-headline-font: 'Playfair Display', serif;
+  --color-body-font: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #FAF9F6;
+  color: #141414;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Editorial Borders and Styling */
+.double-border-bottom {
+  border-bottom: 4px double #141414;
+}
+
+.double-border-top {
+  border-top: 4px double #141414;
+}
+
+.font-editorial-heading {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Custom Scrollbar for the newspaper columns */
+.editorial-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.editorial-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: #dbd9d2;
+  border-radius: 9999px;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a8a69e;
+}
+
